@@ -646,6 +646,57 @@
      26.2614
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-frost",
+    "name": "Frost Park",
+    "town": "Dania Beach",
+    "state": "Florida",
+    "courts": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.1401,
+     26.0555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-seminole",
+    "name": "Seminole Park",
+    "town": "Plantation",
+    "state": "Florida",
+    "courts": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.23549,
+     26.10148
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-osswald",
+    "name": "Osswald Park",
+    "town": "Fort Lauderdale",
+    "state": "Florida",
+    "courts": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.16896,
+     26.15529
+    ]
+   }
   }
  ]
 }

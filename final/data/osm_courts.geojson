@@ -359,7 +359,7 @@
 "osm_id": "w1469922975",
 "sport": "pickleball",
 "access": null,
-"park": "William E. Passannante Ballfield"
+"park": "William E. Passannante Ballfield (painted on a ballfield)"
 },
 "geometry": {
 "type": "Point",
@@ -375,7 +375,7 @@
 "osm_id": "w1469922976",
 "sport": "pickleball",
 "access": null,
-"park": "William E. Passannante Ballfield"
+"park": "William E. Passannante Ballfield (painted on a ballfield)"
 },
 "geometry": {
 "type": "Point",
@@ -391,7 +391,7 @@
 "osm_id": "w1469922977",
 "sport": "pickleball",
 "access": null,
-"park": "William E. Passannante Ballfield"
+"park": "William E. Passannante Ballfield (painted on a ballfield)"
 },
 "geometry": {
 "type": "Point",
@@ -407,7 +407,7 @@
 "osm_id": "w1469922978",
 "sport": "pickleball",
 "access": null,
-"park": "William E. Passannante Ballfield"
+"park": "William E. Passannante Ballfield (painted on a ballfield)"
 },
 "geometry": {
 "type": "Point",
@@ -423,7 +423,7 @@
 "osm_id": "w1469922979",
 "sport": "pickleball",
 "access": null,
-"park": "William E. Passannante Ballfield"
+"park": "William E. Passannante Ballfield (painted on a ballfield)"
 },
 "geometry": {
 "type": "Point",
@@ -2503,7 +2503,7 @@
 "osm_id": "w224024092",
 "sport": "pickleball",
 "access": null,
-"park": "Howard Bennett Playground"
+"park": "Howard Bennett Playground (shared with tennis)"
 },
 "geometry": {
 "type": "Point",
@@ -2599,7 +2599,7 @@
 "osm_id": "w1181518931",
 "sport": "pickleball",
 "access": null,
-"park": "Howard Bennett Playground"
+"park": "Howard Bennett Playground (shared with tennis)"
 },
 "geometry": {
 "type": "Point",
@@ -2615,7 +2615,7 @@
 "osm_id": "w1181518932",
 "sport": "pickleball",
 "access": null,
-"park": "Howard Bennett Playground"
+"park": "Howard Bennett Playground (shared with tennis)"
 },
 "geometry": {
 "type": "Point",
@@ -2631,7 +2631,7 @@
 "osm_id": "w1181518933",
 "sport": "pickleball",
 "access": null,
-"park": "Howard Bennett Playground"
+"park": "Howard Bennett Playground (shared with tennis)"
 },
 "geometry": {
 "type": "Point",

@@ -1,0 +1,2901 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w253134498",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.11716,
+40.82018
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w278372116",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.0098,
+40.68053
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w328275677",
+"sport": "pickleball",
+"access": "yes",
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.9991,
+40.69933
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w479816091",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.13634,
+40.8005
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1130763112",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.13621,
+40.80063
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1190414855",
+"sport": "pickleball",
+"access": null,
+"park": "Southwest Resiliency Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.04281,
+40.73799
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1190414856",
+"sport": "pickleball",
+"access": null,
+"park": "Southwest Resiliency Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.04271,
+40.73797
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1190414857",
+"sport": "pickleball",
+"access": null,
+"park": "Southwest Resiliency Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.04261,
+40.73795
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1190414858",
+"sport": "pickleball",
+"access": null,
+"park": "Southwest Resiliency Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.04286,
+40.73782
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1190414859",
+"sport": "pickleball",
+"access": null,
+"park": "Southwest Resiliency Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.04275,
+40.7378
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1190414860",
+"sport": "pickleball",
+"access": null,
+"park": "Southwest Resiliency Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.04265,
+40.73778
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1234764613",
+"sport": "pickleball",
+"access": "yes",
+"park": "Hudson River Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.00543,
+40.7572
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1234764614",
+"sport": "pickleball",
+"access": "yes",
+"park": "Hudson River Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.00535,
+40.75717
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1234764615",
+"sport": "pickleball",
+"access": "yes",
+"park": "Hudson River Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.00552,
+40.75707
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1234764616",
+"sport": "pickleball",
+"access": "yes",
+"park": "Hudson River Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.00545,
+40.75704
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1256929313",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.99558,
+40.70107
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1256929323",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.99547,
+40.70077
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1267603660",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.99568,
+40.70085
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1313344957",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.1614,
+40.80161
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1313344958",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.16133,
+40.80167
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1314278456",
+"sport": "pickleball",
+"access": null,
+"park": "Stephen R. Gregg Bayonne Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.11349,
+40.68551
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1314278457",
+"sport": "pickleball",
+"access": null,
+"park": "Stephen R. Gregg Bayonne Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.1133,
+40.68542
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1469922975",
+"sport": "pickleball",
+"access": null,
+"park": "William E. Passannante Ballfield"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.00208,
+40.72853
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1469922976",
+"sport": "pickleball",
+"access": null,
+"park": "William E. Passannante Ballfield"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.0023,
+40.72864
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1469922977",
+"sport": "pickleball",
+"access": null,
+"park": "William E. Passannante Ballfield"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.00234,
+40.72858
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1469922978",
+"sport": "pickleball",
+"access": null,
+"park": "William E. Passannante Ballfield"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.00239,
+40.72853
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1469922979",
+"sport": "pickleball",
+"access": null,
+"park": "William E. Passannante Ballfield"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.00244,
+40.72847
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1516376391",
+"sport": "pickleball",
+"access": null,
+"park": "West Hudson Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.15351,
+40.75316
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1516376392",
+"sport": "pickleball",
+"access": null,
+"park": "West Hudson Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.15343,
+40.7532
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1550384650",
+"sport": "pickleball",
+"access": null,
+"park": "14th Street Viaduct Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.03185,
+40.75433
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1550384651",
+"sport": "pickleball",
+"access": null,
+"park": "14th Street Viaduct Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.03213,
+40.75438
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1552142348",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.1055,
+40.70445
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w918329369",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.15233,
+26.31059
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w918329370",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.15232,
+26.31043
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w982218986",
+"sport": "pickleball",
+"access": null,
+"park": "Jacaranda Lakes Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.27471,
+26.13971
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1005665504",
+"sport": "pickleball",
+"access": null,
+"park": "Suellen H. Fardelmann Sports Complex"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.28667,
+26.04309
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1005665505",
+"sport": "pickleball",
+"access": null,
+"park": "Suellen H. Fardelmann Sports Complex"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.28656,
+26.04309
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1005665506",
+"sport": "pickleball",
+"access": null,
+"park": "Suellen H. Fardelmann Sports Complex"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.28655,
+26.04293
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1005665507",
+"sport": "pickleball",
+"access": null,
+"park": "Suellen H. Fardelmann Sports Complex"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.28666,
+26.04292
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1005665508",
+"sport": "pickleball",
+"access": null,
+"park": "Suellen H. Fardelmann Sports Complex"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.28665,
+26.04276
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1005665509",
+"sport": "pickleball",
+"access": null,
+"park": "Suellen H. Fardelmann Sports Complex"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.28655,
+26.04276
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1007087041",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.2577,
+26.04754
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1007087042",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.25761,
+26.04754
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1007087043",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.2576,
+26.04739
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1007087044",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.25769,
+26.04739
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1019249324",
+"sport": "pickleball",
+"access": null,
+"park": "Terramar Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.21508,
+26.32541
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1019249325",
+"sport": "pickleball",
+"access": null,
+"park": "Terramar Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.21523,
+26.32535
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1019249326",
+"sport": "pickleball",
+"access": null,
+"park": "Terramar Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.21515,
+26.3252
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1019249327",
+"sport": "pickleball",
+"access": null,
+"park": "Terramar Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.215,
+26.32526
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1031870776",
+"sport": "pickleball",
+"access": null,
+"park": "Holiday Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.13278,
+26.1333
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1031870779",
+"sport": "pickleball",
+"access": null,
+"park": "Holiday Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.1327,
+26.13336
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1031870780",
+"sport": "pickleball",
+"access": null,
+"park": "Holiday Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.13281,
+26.13349
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1031870783",
+"sport": "pickleball",
+"access": null,
+"park": "Holiday Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.1329,
+26.13343
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1031870784",
+"sport": "pickleball",
+"access": null,
+"park": "Holiday Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.13292,
+26.13362
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1031870787",
+"sport": "pickleball",
+"access": null,
+"park": "Holiday Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.13301,
+26.13356
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1065695883",
+"sport": "pickleball",
+"access": "yes",
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.17349,
+25.96582
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1099722197",
+"sport": "pickleball",
+"access": null,
+"park": "Stan Goldman Memorial Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.16896,
+26.01736
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1099722198",
+"sport": "pickleball",
+"access": null,
+"park": "Stan Goldman Memorial Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.16905,
+26.01736
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1099722199",
+"sport": "pickleball",
+"access": null,
+"park": "Stan Goldman Memorial Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.16905,
+26.01765
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1099722200",
+"sport": "pickleball",
+"access": null,
+"park": "Stan Goldman Memorial Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.16896,
+26.01765
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1099722201",
+"sport": "pickleball",
+"access": null,
+"park": "Stan Goldman Memorial Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.169,
+26.01751
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1103222976",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.17947,
+26.05495
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1103222977",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.17956,
+26.05495
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1103222978",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.17964,
+26.05494
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1103222979",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.17975,
+26.05494
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1103222980",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.17983,
+26.05494
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1103222981",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.18001,
+26.05494
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1103222982",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.17993,
+26.05494
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1215492783",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.23603,
+26.07414
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1215492784",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.23628,
+26.07414
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1215492785",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.23652,
+26.07414
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1238691749",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.25158,
+26.0393
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1238691750",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.25171,
+26.03923
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1245122919",
+"sport": "pickleball",
+"access": "yes",
+"park": "Weston Regional Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.41986,
+26.10319
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1245122920",
+"sport": "pickleball",
+"access": "yes",
+"park": "Weston Regional Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.41975,
+26.10319
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1245122921",
+"sport": "pickleball",
+"access": "yes",
+"park": "Weston Regional Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.41986,
+26.10339
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1245122922",
+"sport": "pickleball",
+"access": "yes",
+"park": "Weston Regional Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.41975,
+26.10338
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1286710847",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.12478,
+26.14391
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1286710848",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.12468,
+26.1439
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1286710849",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.12458,
+26.14391
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1286710850",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.12477,
+26.14374
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1286710851",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.12467,
+26.14374
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1286710852",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.12458,
+26.14374
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1321460789",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.22287,
+26.32974
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1321460790",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.22297,
+26.32974
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1321460791",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.22307,
+26.32974
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1321460792",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.22307,
+26.32956
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1321460793",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.22297,
+26.32956
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1321460794",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.22286,
+26.32956
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1332851969",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.16846,
+26.29532
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1332851970",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.16846,
+26.29517
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1332852099",
+"sport": "pickleball",
+"access": "private",
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.22594,
+26.33303
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1332852100",
+"sport": "pickleball",
+"access": "private",
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.22604,
+26.33305
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1355443780",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.30086,
+25.99229
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1356689482",
+"sport": "pickleball",
+"access": "yes",
+"park": "Weston Regional Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.41938,
+26.10338
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1356689483",
+"sport": "pickleball",
+"access": "yes",
+"park": "Weston Regional Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.41949,
+26.10338
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1356689484",
+"sport": "pickleball",
+"access": "yes",
+"park": "Weston Regional Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.41949,
+26.10318
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1356689485",
+"sport": "pickleball",
+"access": "yes",
+"park": "Weston Regional Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.41938,
+26.10318
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1374873549",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.08714,
+26.25163
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1491075065",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.13605,
+26.31014
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1491075066",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.13596,
+26.31013
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1491075067",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.13579,
+26.31012
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1491075068",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.13588,
+26.31013
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1496205651",
+"sport": "pickleball",
+"access": null,
+"park": "Savanna Commons"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.41479,
+26.12048
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1498343089",
+"sport": "pickleball",
+"access": null,
+"park": "Tequesta Trace Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.39215,
+26.10703
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1498343090",
+"sport": "pickleball",
+"access": null,
+"park": "Tequesta Trace Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.39207,
+26.10696
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1498343091",
+"sport": "pickleball",
+"access": null,
+"park": "Tequesta Trace Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.39199,
+26.10688
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1498343092",
+"sport": "pickleball",
+"access": null,
+"park": "Tequesta Trace Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.39212,
+26.10677
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1498343093",
+"sport": "pickleball",
+"access": null,
+"park": "Tequesta Trace Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.3922,
+26.10685
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1498343094",
+"sport": "pickleball",
+"access": null,
+"park": "Tequesta Trace Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.39228,
+26.10692
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1510535643",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.11549,
+26.28845
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1510535644",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.11549,
+26.28838
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1510535645",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.11549,
+26.28831
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1510535646",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.11549,
+26.28824
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1515000863",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.1605,
+26.22613
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546094759",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.09442,
+26.32923
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546094760",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.09432,
+26.32916
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546094761",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.09422,
+26.3291
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546094762",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.09412,
+26.32903
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546095459",
+"sport": "pickleball",
+"access": null,
+"park": "Dan Witt Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.09334,
+26.28792
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546095460",
+"sport": "pickleball",
+"access": null,
+"park": "Dan Witt Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.09334,
+26.28785
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546095461",
+"sport": "pickleball",
+"access": null,
+"park": "Dan Witt Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.09334,
+26.28777
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546095462",
+"sport": "pickleball",
+"access": null,
+"park": "Dan Witt Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.09334,
+26.2877
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546099132",
+"sport": "pickleball",
+"access": null,
+"park": "Plantation Central Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.27126,
+26.12799
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546099133",
+"sport": "pickleball",
+"access": null,
+"park": "Plantation Central Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.27113,
+26.12799
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546099134",
+"sport": "pickleball",
+"access": null,
+"park": "Plantation Central Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.27113,
+26.12782
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546099135",
+"sport": "pickleball",
+"access": null,
+"park": "Plantation Central Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.27126,
+26.12782
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546099136",
+"sport": "pickleball",
+"access": null,
+"park": "Plantation Central Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.27126,
+26.12764
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546099137",
+"sport": "pickleball",
+"access": null,
+"park": "Plantation Central Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.27113,
+26.12764
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546099138",
+"sport": "pickleball",
+"access": null,
+"park": "Plantation Central Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.27147,
+26.12764
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546099139",
+"sport": "pickleball",
+"access": null,
+"park": "Plantation Central Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.2716,
+26.12764
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546099140",
+"sport": "pickleball",
+"access": null,
+"park": "Plantation Central Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.27148,
+26.12782
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546099141",
+"sport": "pickleball",
+"access": null,
+"park": "Plantation Central Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.2716,
+26.12782
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546099142",
+"sport": "pickleball",
+"access": null,
+"park": "Plantation Central Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.27148,
+26.12799
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546099143",
+"sport": "pickleball",
+"access": null,
+"park": "Plantation Central Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.2716,
+26.12799
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546110210",
+"sport": "pickleball",
+"access": "private",
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.3289,
+25.99921
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546110211",
+"sport": "pickleball",
+"access": "private",
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.32881,
+25.99914
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546110212",
+"sport": "pickleball",
+"access": "private",
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.32871,
+25.99908
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546110213",
+"sport": "pickleball",
+"access": "private",
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.32901,
+25.99908
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546110214",
+"sport": "pickleball",
+"access": "private",
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.32892,
+25.99902
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1546110215",
+"sport": "pickleball",
+"access": "private",
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.32883,
+25.99895
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1589998447",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.12055,
+25.95735
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1589998448",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.12064,
+25.95735
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1589999889",
+"sport": "pickleball",
+"access": "yes",
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.17348,
+25.96566
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1589999890",
+"sport": "pickleball",
+"access": "yes",
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.17349,
+25.96599
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1589999891",
+"sport": "pickleball",
+"access": "yes",
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.1735,
+25.96615
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1590000511",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.10578,
+26.10474
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1590001207",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.10199,
+26.16615
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1590002871",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.11427,
+26.30905
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1590002872",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.11426,
+26.30889
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1590002873",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.1141,
+26.3089
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1590002874",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.11411,
+26.30906
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1590003476",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.12935,
+26.314
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1590003477",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.12935,
+26.31416
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1590003478",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.1292,
+26.31416
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1590003479",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-80.12919,
+26.314
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w224024092",
+"sport": "pickleball",
+"access": null,
+"park": "Howard Bennett Playground"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.93829,
+40.81368
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w239570726",
+"sport": "tennis;pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.95577,
+40.74421
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w239570727",
+"sport": "tennis;pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.95568,
+40.7442
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w239570728",
+"sport": "tennis;pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.95559,
+40.74418
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w239570729",
+"sport": "tennis;pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.9555,
+40.74416
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1079337849",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.98415,
+40.71905
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1181518931",
+"sport": "pickleball",
+"access": null,
+"park": "Howard Bennett Playground"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.93834,
+40.81362
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1181518932",
+"sport": "pickleball",
+"access": null,
+"park": "Howard Bennett Playground"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.93838,
+40.81356
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1181518933",
+"sport": "pickleball",
+"access": null,
+"park": "Howard Bennett Playground"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.93843,
+40.8135
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1233866744",
+"sport": "pickleball",
+"access": null,
+"park": "Riverside Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.97037,
+40.80558
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1253112611",
+"sport": "pickleball",
+"access": null,
+"park": "Riverside Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.97021,
+40.80552
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1253112612",
+"sport": "pickleball",
+"access": null,
+"park": "Riverside Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.97009,
+40.80568
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1303174390",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.97043,
+40.82968
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1324901416",
+"sport": "pickleball",
+"access": null,
+"park": "Carl Schurz Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.94449,
+40.77346
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1324901417",
+"sport": "pickleball",
+"access": null,
+"park": "Carl Schurz Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.94444,
+40.77353
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1324901418",
+"sport": "pickleball",
+"access": null,
+"park": "Carl Schurz Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.94438,
+40.77359
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1355103358",
+"sport": "pickleball",
+"access": "private",
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.90671,
+40.69585
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1433180243",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.00984,
+40.86021
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1433180244",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.00983,
+40.86012
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1433180245",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.00981,
+40.86003
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1433180246",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.01006,
+40.86
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1433180247",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.01008,
+40.86009
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1433180248",
+"sport": "pickleball",
+"access": null,
+"park": null
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-74.0101,
+40.86019
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1461289122",
+"sport": "pickleball",
+"access": null,
+"park": "Riverside Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.97014,
+40.80548
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"osm_id": "w1461289123",
+"sport": "pickleball",
+"access": null,
+"park": "Riverside Park"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+-73.97029,
+40.80555
+]
+}
+}
+]
+}

@@ -1,0 +1,651 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "braddock",
+    "name": "James J. Braddock Park",
+    "town": "North Bergen",
+    "state": "New Jersey",
+    "courts": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.9993,
+     40.7993
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "southwest",
+    "name": "Southwest Resiliency Park",
+    "town": "Hoboken",
+    "state": "New Jersey",
+    "courts": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.0427,
+     40.7381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "buchmuller",
+    "name": "Buchmuller Park",
+    "town": "Secaucus",
+    "state": "New Jersey",
+    "courts": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.0548,
+     40.7906
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "lincoln",
+    "name": "Lincoln Park",
+    "town": "Jersey City",
+    "state": "New Jersey",
+    "courts": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.086,
+     40.7246
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "washington",
+    "name": "Washington Park",
+    "town": "Union City",
+    "state": "New Jersey",
+    "courts": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.0413,
+     40.7527
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hudsonriver",
+    "name": "Hudson River Park",
+    "town": "Manhattan",
+    "state": "New York",
+    "courts": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.0055,
+     40.757
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "riverside",
+    "name": "Riverside Park",
+    "town": "Manhattan",
+    "state": "New York",
+    "courts": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.9703,
+     40.8056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "schurz",
+    "name": "Carl Schurz Park",
+    "town": "Manhattan",
+    "state": "New York",
+    "courts": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.9445,
+     40.7735
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "stuytown",
+    "name": "Stuyvesant Town and Peter Cooper Village",
+    "town": "Manhattan",
+    "state": "New York",
+    "courts": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.9764,
+     40.7296
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bayonne",
+    "name": "G. Thomas DiDomenico 16th Street Park",
+    "town": "Bayonne",
+    "state": "New Jersey",
+    "courts": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.1318,
+     40.6628
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "stvartan",
+    "name": "St. Vartan Park",
+    "town": "Manhattan",
+    "state": "New York",
+    "courts": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.9749,
+     40.7457
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "centralpark",
+    "name": "Central Park",
+    "town": "Manhattan",
+    "state": "New York",
+    "courts": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.95936,
+     40.79138
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "rooseveltisland",
+    "name": "Roosevelt Island Sportspark",
+    "town": "Manhattan",
+    "state": "New York",
+    "courts": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.95417,
+     40.75597
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "walker",
+    "name": "James J. Walker Park",
+    "town": "Manhattan",
+    "state": "New York",
+    "courts": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -74.00592,
+     40.72969
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "riversidesouth",
+    "name": "Riverside Park South",
+    "town": "Manhattan",
+    "state": "New York",
+    "courts": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.9926,
+     40.77394
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-holiday",
+    "name": "Holiday Park",
+    "town": "Fort Lauderdale",
+    "state": "Florida",
+    "courts": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.1328,
+     26.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-plantation",
+    "name": "Plantation Central Park",
+    "town": "Plantation",
+    "state": "Florida",
+    "courts": 17
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.2711,
+     26.128
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-pompano",
+    "name": "Pompano Beach Community Park",
+    "town": "Pompano Beach",
+    "state": "Florida",
+    "courts": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.1029,
+     26.2423
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-jacoby",
+    "name": "Sgt. Kip A. Jacoby Park",
+    "town": "Pompano Beach",
+    "state": "Florida",
+    "courts": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.1229,
+     26.22245
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-brummer",
+    "name": "George Brummer Park",
+    "town": "Pompano Beach",
+    "state": "Florida",
+    "courts": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.17498,
+     26.21902
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-mitchell-moore",
+    "name": "Mitchell/Moore Park",
+    "town": "Pompano Beach",
+    "state": "Florida",
+    "courts": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.13493,
+     26.24236
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-terramar",
+    "name": "Terramar Park",
+    "town": "Parkland",
+    "state": "Florida",
+    "courts": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.21513,
+     26.32531
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-benenson",
+    "name": "Benenson Park",
+    "town": "Fort Lauderdale",
+    "state": "Florida",
+    "courts": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.19019,
+     26.10356
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-hagen",
+    "name": "Hagen Park",
+    "town": "Wilton Manors",
+    "state": "Florida",
+    "courts": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.13944,
+     26.15337
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-centennial",
+    "name": "City Centennial Park",
+    "town": "Oakland Park",
+    "state": "Florida",
+    "courts": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.14226,
+     26.17568
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-stan-goldman",
+    "name": "Stanley Goldman Memorial Park",
+    "town": "Hollywood",
+    "state": "Florida",
+    "courts": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.16901,
+     26.0175
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-jefferson",
+    "name": "Jefferson Park",
+    "town": "Hollywood",
+    "state": "Florida",
+    "courts": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.13856,
+     26.00643
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-coral-gate",
+    "name": "Coral Gate Park",
+    "town": "Margate",
+    "state": "Florida",
+    "courts": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.19927,
+     26.26456
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-firefighters",
+    "name": "Firefighters Park",
+    "town": "Margate",
+    "state": "Florida",
+    "courts": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.2217,
+     26.2585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-riverside-cs",
+    "name": "Riverside Park",
+    "town": "Coral Springs",
+    "state": "Florida",
+    "courts": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.27975,
+     26.23083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-cypress",
+    "name": "Cypress Park",
+    "town": "Coral Springs",
+    "state": "Florida",
+    "courts": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.26651,
+     26.25005
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-fardelmann",
+    "name": "Suellen H. Fardelmann Sports Complex",
+    "town": "Cooper City",
+    "state": "Florida",
+    "courts": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.2866,
+     26.0431
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-bamford",
+    "name": "Bamford Sports Complex",
+    "town": "Davie",
+    "state": "Florida",
+    "courts": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.2682,
+     26.0689
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-george-english",
+    "name": "George English Park",
+    "town": "Fort Lauderdale",
+    "state": "Florida",
+    "courts": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.11623,
+     26.14057
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-weston-regional",
+    "name": "Weston Regional Park",
+    "town": "Weston",
+    "state": "Florida",
+    "courts": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.41962,
+     26.10328
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-maxwell",
+    "name": "Paul J. Maxwell Park",
+    "town": "Pembroke Pines",
+    "state": "Florida",
+    "courts": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.23222,
+     25.99892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-coconut-creek",
+    "name": "Coconut Creek Community Center",
+    "town": "Coconut Creek",
+    "state": "Florida",
+    "courts": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.18533,
+     26.24326
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sfl-coral-springs-tennis",
+    "name": "Coral Springs Tennis Center",
+    "town": "Coral Springs",
+    "state": "Florida",
+    "courts": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -80.2918,
+     26.2614
+    ]
+   }
+  }
+ ]
+}

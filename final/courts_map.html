@@ -2199,5 +2199,8 @@
             ).addTo(map_1263d1ce788ebdbe43bad1c6be7982fc);
 
         
+
+            // keep the courts on top when a tract layer is turned on
+            map_1263d1ce788ebdbe43bad1c6be7982fc.on('overlayadd', function() { feature_group_e2d610847a1717adfba6e342e0e4539e.bringToFront(); feature_group_fe1076e1fc60f8d04043e24bd0d22040.bringToFront(); });
 </script>
 </html>
